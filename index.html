@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mini Social App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- AUTH SECTION -->
+<div id="authSection">
+
+  <!-- LOGIN -->
+  <div class="auth-box" id="loginBox">
+    <h2>Login</h2>
+    <input type="email" id="loginEmail" placeholder="Email">
+    <input type="password" id="loginPassword" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p>Don't have account? <span onclick="showSignup()">Sign Up</span></p>
+  </div>
+
+  <!-- SIGNUP -->
+  <div class="auth-box hide" id="signupBox">
+    <h2>Sign Up</h2>
+    <input type="text" id="signupName" placeholder="Name">
+    <input type="email" id="signupEmail" placeholder="Email">
+    <input type="password" id="signupPassword" placeholder="Password">
+    <button onclick="signup()">Create Account</button>
+    <p>Already have account? <span onclick="showLogin()">Login</span></p>
+  </div>
+
+</div>
+
+<!-- SOCIAL APP -->
+<div id="socialApp" class="hide">
+
+  <header>
+    <h2>Mini Social App</h2>
+    <p id="welcomeUser"></p>
+    <div>
+      <button onclick="toggleTheme()">🌙</button>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </header>
+
+  <!-- Create Post -->
+  <div class="post-box">
+    <textarea id="postText" placeholder="What's on your mind?"></textarea>
+    <input type="text" id="postImage" placeholder="Image URL (optional)">
+    <button onclick="createPost()">Post</button>
+  </div>
+
+  <!-- Search + Sort -->
+  <div class="filter-row">
+    <input type="text" id="searchInput" placeholder="Search..." onkeyup="searchPosts()">
+    <select id="sort" onchange="sortPosts()">
+      <option value="new">Latest</option>
+      <option value="old">Oldest</option>
+      <option value="likes">Most Liked</option>
+    </select>
+  </div>
+
+  <!-- Posts -->
+  <div id="postContainer"></div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

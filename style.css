@@ -1,0 +1,162 @@
+:root {
+  --bg: #f5f6fa;
+  --text: #111;
+  --card: #fff;
+  --accent: #007bff;
+}
+
+body.dark-mode {
+  --bg: #121212;
+  --text: #f1f1f1;
+  --card: #1e1e1e;
+  --accent: #38bdf8;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  padding: 20px;
+  margin: 0;
+  transition: 0.3s;
+}
+
+.hide { display: none; }
+
+/* AUTH BOX */
+.auth-box {
+  width: 320px;
+  margin: auto;
+  background: var(--card);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.auth-box input, .auth-box button {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+
+.auth-box button {
+  background-color: var(--accent);
+  color: white;
+  border: none;
+}
+
+.auth-box span {
+  color: var(--accent);
+  cursor: pointer;
+}
+
+/* SOCIAL APP */
+#socialApp {
+  max-width: 600px;
+  margin: auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+header button {
+  padding: 6px 12px;
+  margin-left: 5px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.post-box {
+  background: var(--card);
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.post-box textarea, .post-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+
+.post-box button {
+  background: #28a745;
+  color: #fff;
+  border: none;
+  padding: 10px 0;
+  width: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.filter-row {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.filter-row input, .filter-row select {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+
+/* POSTS */
+.post {
+  background: var(--card);
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.post img {
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+
+.post button {
+  margin-top: 8px;
+  margin-right: 5px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.post button.like {
+  background: #e0245e;
+  color: white;
+}
+
+.post button.delete {
+  background: #6c757d;
+  color: white;
+}
+
+/* Responsive */
+@media(max-width: 600px){
+  .filter-row {
+    flex-direction: column;
+  }
+}
